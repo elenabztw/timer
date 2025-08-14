@@ -1,0 +1,13 @@
+body {
+  background-color: rgb(57, 57, 91);
+  min-height: 100vh;
+  margin: auto;
+}
+
+.Time {
+  font-size: 100px;
+  color: aliceblue;
+  position: absolute;
+  margin-top: 100px;
+  margin-left: 500px;
+}
