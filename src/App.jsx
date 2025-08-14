@@ -9,6 +9,7 @@ function App() {
     <>
     <div className='App'>
       <Timer />
+      <p>Learn React</p>
     </div>
     </>
   )
